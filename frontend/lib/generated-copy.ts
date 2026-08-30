@@ -1,0 +1,88 @@
+// synced from ../../content - source of truth root content/
+// Copywriters правят root content/; при drift - sync сюда (frontend-2 / PM).
+
+export const labels = {
+  nav: {
+    home: "Главная",
+    dashboard: "Кабинет",
+    login: "Войти",
+    logout: "Выйти",
+  },
+  auth: {
+    email: "Email",
+    password: "Пароль",
+    loginSubmit: "Войти",
+    registerSubmit: "Создать аккаунт",
+    toRegister: "Нет аккаунта",
+    toLogin: "Уже есть аккаунт",
+  },
+  dashboard: {
+    title: "Мои списки",
+    create: "Новый список",
+    empty: "Пока нет списков. Создай первый.",
+  },
+  wishlist: {
+    title: "Название",
+    birthday: "Дата рождения",
+    bgColor: "Цвет фона",
+    save: "Сохранить",
+    publicLink: "Публичная ссылка",
+    copyLink: "Копировать ссылку",
+  },
+  item: {
+    addByLink: "По ссылке",
+    addManual: "Вручную",
+    url: "Ссылка на товар",
+    parse: "Подтянуть данные",
+    title: "Название",
+    price: "Цена",
+    image: "Фото",
+    notes: "Заметка",
+    save: "Добавить",
+    edit: "Изменить",
+    delete: "Удалить",
+    refresh: "Обновить цену",
+    emptyOwner: "Пока пусто. Добавь первый товар.",
+  },
+  public: {
+    countdown: "Осталось {days} дн.",
+    countdownToday: "Сегодня день рождения",
+    filterAll: "Все",
+    filterReserved: "Забронированные",
+    filterFree: "Свободные",
+    buy: "Купить",
+    reserve: "Забронировать",
+    release: "Снять бронь",
+    reserved: "Забронировано",
+    outOfStock: "Нет в наличии",
+    empty: "В списке пока ничего нет.",
+    emptyFilter: "Ничего в этой категории.",
+  },
+} as const;
+
+export const errors = {
+  validation: "Проверь поля и попробуй снова",
+  parse_failed: "Не удалось прочитать ссылку. Заполни вручную",
+  unauthorized: "Нужно войти",
+  forbidden: "Нет доступа",
+  not_your_reservation: "Это чужая бронь",
+  not_found: "Не найдено",
+  item_reserved: "Уже забронировано",
+  email_taken: "Этот email уже занят",
+  rate_limited: "Слишком часто. Подожди немного",
+  server: "Что-то сломалось. Попробуй ещё раз",
+  login_failed: "Неверный email или пароль",
+  network: "Нет сети. Проверь соединение",
+  toast: {
+    saved: "Сохранено",
+    deleted: "Удалено",
+    reserved: "Забронировано",
+    released: "Бронь снята",
+    linkCopied: "Ссылка скопирована",
+  },
+  field: {
+    required: "Заполни поле",
+    email: "Нужен нормальный email",
+    password: "Пароль слишком короткий",
+  },
+} as const;

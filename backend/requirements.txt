@@ -1,0 +1,12 @@
+# Django API
+Django>=5.2,<6
+django-ninja>=1.6,<2
+django-cors-headers>=4.9,<5
+python-dotenv>=1.0,<2
+dj-database-url>=3.0,<4
+
+# Optional Postgres (docker-compose / prod)
+psycopg[binary]>=3.2,<4
+
+# Ozon product parse (site blocks plain HTTP)
+selenium>=4.20,<5

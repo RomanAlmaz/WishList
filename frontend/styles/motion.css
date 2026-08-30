@@ -1,0 +1,95 @@
+/* Motion - card stagger, filter crossfade, reserve microfeedback */
+
+@keyframes wl-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wl-filter-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wl-reserve-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(0.97);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes wl-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-2px);
+  }
+  75% {
+    transform: translateX(2px);
+  }
+}
+
+.wl-card-enter {
+  animation: wl-card-enter var(--wl-duration) var(--wl-ease-out) both;
+}
+
+.wl-card-enter[data-stagger="0"] {
+  animation-delay: 0ms;
+}
+.wl-card-enter[data-stagger="1"] {
+  animation-delay: 40ms;
+}
+.wl-card-enter[data-stagger="2"] {
+  animation-delay: 80ms;
+}
+.wl-card-enter[data-stagger="3"] {
+  animation-delay: 120ms;
+}
+.wl-card-enter[data-stagger="4"] {
+  animation-delay: 160ms;
+}
+
+.wl-filter-fade {
+  animation: wl-filter-fade 160ms var(--wl-ease-out) both;
+}
+
+.wl-reserve-pop {
+  animation: wl-reserve-pop var(--wl-duration-fast) var(--wl-ease-out);
+}
+
+.wl-shake {
+  animation: wl-shake var(--wl-duration-fast) ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wl-card-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .wl-filter-fade {
+    animation: none;
+  }
+
+  .wl-reserve-pop,
+  .wl-shake {
+    animation: none;
+  }
+}

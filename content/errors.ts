@@ -1,0 +1,26 @@
+export const errors = {
+  validation: "Проверь поля и попробуй снова",
+  parse_failed: "Не удалось прочитать ссылку. Заполни вручную",
+  unauthorized: "Нужно войти",
+  forbidden: "Нет доступа",
+  not_your_reservation: "Это чужая бронь",
+  not_found: "Не найдено",
+  item_reserved: "Уже забронировано",
+  email_taken: "Этот email уже занят",
+  rate_limited: "Слишком часто. Подожди немного",
+  server: "Что-то сломалось. Попробуй ещё раз",
+  login_failed: "Неверный email или пароль",
+  network: "Нет сети. Проверь соединение",
+  toast: {
+    saved: "Сохранено",
+    deleted: "Удалено",
+    reserved: "Забронировано",
+    released: "Бронь снята",
+    linkCopied: "Ссылка скопирована",
+  },
+  field: {
+    required: "Заполни поле",
+    email: "Нужен нормальный email",
+    password: "Пароль слишком короткий",
+  },
+} as const;

@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700&display=swap");
+
+:root {
+  /* Color - app shell */
+  --wl-bg: oklch(0.985 0.004 240);
+  --wl-bg-elevated: oklch(1 0 0);
+  --wl-bg-muted: oklch(0.955 0.006 240);
+  --wl-fg: oklch(0.22 0.02 250);
+  --wl-fg-muted: oklch(0.52 0.02 250);
+  --wl-border: oklch(0.88 0.01 240);
+  --wl-accent: oklch(0.48 0.09 195);
+  --wl-accent-fg: oklch(0.99 0.005 195);
+  --wl-accent-hover: oklch(0.42 0.09 195);
+  --wl-accent-subtle: oklch(0.94 0.03 195);
+  --wl-danger: oklch(0.55 0.18 25);
+  --wl-danger-fg: oklch(0.99 0.01 25);
+  --wl-ok: oklch(0.55 0.12 155);
+  --wl-ok-fg: oklch(0.99 0.01 155);
+  --wl-warning: oklch(0.72 0.12 75);
+
+  --wl-ring: oklch(0.48 0.09 195 / 0.45);
+
+  --wl-radius-sm: 6px;
+  --wl-radius: 8px;
+  --wl-radius-lg: 12px;
+  --wl-radius-full: 9999px;
+
+  --wl-font-sans: "Manrope", ui-sans-serif, sans-serif;
+  --wl-font-display: "Syne", ui-sans-serif, sans-serif;
+  --wl-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --wl-text-xs: 0.75rem;
+  --wl-text-sm: 0.8125rem;
+  --wl-text-md: 0.875rem;
+  --wl-text-lg: 1rem;
+  --wl-text-xl: 1.25rem;
+  --wl-text-display: 1.75rem;
+  --wl-text-display-lg: 2.25rem;
+  --wl-leading-tight: 1.25;
+  --wl-leading-snug: 1.4;
+  --wl-leading-body: 1.5;
+  --wl-tracking-display: -0.02em;
+
+  --wl-space-0: 0;
+  --wl-space-0-5: 2px;
+  --wl-space-1: 4px;
+  --wl-space-1-5: 6px;
+  --wl-space-2: 8px;
+  --wl-space-3: 12px;
+  --wl-space-4: 16px;
+  --wl-space-5: 20px;
+  --wl-space-6: 24px;
+  --wl-space-8: 32px;
+  --wl-space-10: 40px;
+  --wl-space-12: 48px;
+
+  --wl-shadow-sm: 0 1px 2px oklch(0.22 0.02 250 / 0.06);
+  --wl-shadow-card: 0 1px 3px oklch(0.22 0.02 250 / 0.08);
+
+  --wl-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --wl-duration-fast: 120ms;
+  --wl-duration: 180ms;
+  --wl-duration-slow: 240ms;
+
+  --wl-bg-user: var(--wl-bg);
+  --wl-on-bg-fg: var(--wl-fg);
+  --wl-on-bg-muted: var(--wl-fg-muted);
+  --wl-surface-public: oklch(1 0 0 / 0.94);
+  --wl-filter-sticky-bg: color-mix(in oklch, var(--wl-bg-user) 88%, var(--wl-on-bg-fg));
+
+  /* HeroUI theme bridge */
+  --accent: var(--wl-accent);
+  --accent-foreground: var(--wl-accent-fg);
+  --background: var(--wl-bg);
+  --foreground: var(--wl-fg);
+  --danger: var(--wl-danger);
+  --danger-foreground: var(--wl-danger-fg);
+  --success: var(--wl-ok);
+  --success-foreground: var(--wl-ok-fg);
+  --muted: var(--wl-fg-muted);
+  --border: var(--wl-border);
+  --radius: var(--wl-radius);
+  --field-radius: var(--wl-radius);
+}
+
+@theme inline {
+  --font-sans: var(--wl-font-sans);
+  --font-display: var(--wl-font-display);
+  --font-mono: var(--wl-font-mono);
+  --color-background: var(--wl-bg);
+  --color-foreground: var(--wl-fg);
+  --color-accent: var(--wl-accent);
+  --color-danger: var(--wl-danger);
+}
+
+body {
+  background: var(--wl-bg);
+  color: var(--wl-fg);
+  font-family: var(--wl-font-sans);
+  font-size: var(--wl-text-md);
+  line-height: var(--wl-leading-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wl-display {
+  font-family: var(--wl-font-display);
+  letter-spacing: var(--wl-tracking-display);
+  line-height: var(--wl-leading-tight);
+}
+
+@media (min-width: 1024px) {
+  .wl-display {
+    font-size: var(--wl-text-display-lg);
+  }
+}
+
+.wl-focus-ring:focus-visible {
+  outline: 2px solid var(--wl-ring);
+  outline-offset: 2px;
+}
